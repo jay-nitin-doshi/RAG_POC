@@ -1,0 +1,972 @@
+{
+  "not_an_ingestion_input": true,
+  "notes": "Authored reference expectations, checked against PDF text; these are not measured vector-search results. Page numbers refer to this expanded pack.",
+  "answers": [
+    {
+      "id": "Q01",
+      "expected_behavior": "retrieve",
+      "answer": "4 hours after identity verification; opening a ticket alone does not start the wait. Admin approval and execution review remain required.",
+      "evidence": [
+        {
+          "source_file": "access_policies/access-policy-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The recovery waiting period is 4 hours after identity verification."
+        },
+        {
+          "source_file": "access_policies/access-policy-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "An organization admin must approve account recovery."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "expected_behavior": "retrieve",
+      "answer": "2025: SSO not available on Standard. 2026: SecureLogin add-on can enable SSO; base Standard does not include it. AuditExport does not enable SSO.",
+      "evidence": [
+        {
+          "source_file": "access_policies/access-policy-2025.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Single sign-on (SSO) is NOT available"
+        },
+        {
+          "source_file": "access_policies/access-policy-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Standard customers may purchase the SecureLogin add-on"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "expected_behavior": "retrieve",
+      "answer": "4 business hours, business hours only. Monday-Friday 09:00-18:00 Singapore time excluding Singapore public holidays. This is not a resolution guarantee.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "4 business hours"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Business hours are Monday-Friday"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "expected_behavior": "retrieve",
+      "answer": "30 minutes with continuous 24/7 P1 coverage. P3 has business-hours coverage; first response is not resolution.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "30 minutes"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "P1 and P2 response clocks run continuously"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "expected_behavior": "retrieve",
+      "answer": "No. Customer-side configuration is excluded even if the ticket is P1.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "customer-side misconfiguration remains excluded"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "expected_behavior": "retrieve",
+      "answer": "An active paid subscription, evidence, organization ID, incident references and outage period; claim within 10 calendar days after month end. Cap 10% of affected monthly subscription fee; future invoice credit, not cash. No fixed credit-rate bands are supplied.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Credits are not automatic."
+        },
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "A claim must be submitted within 10 calendar days"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "capped at 10%"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "expected_behavior": "retrieve",
+      "answer": "Subject to eligibility: 99.0% -> 5%; 95.0% -> 15%; 99.95% -> no credit. Do not use display rounding to select a band.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "99.0% to below 99.95%"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "Exactly 99.0% belongs"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "expected_behavior": "retrieve",
+      "answer": "Trials are not eligible. An otherwise eligible paid customer files within 20 calendar days after month end.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Customers on a trial plan are NOT eligible"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "within 20 calendar days"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "expected_behavior": "retrieve",
+      "answer": "Expired authorization token. Admin reauthorization first, then syncbridge diagnose --error E03 --version v2.1 and one synchronization retry. Escalate a persistent E03. Password reset alone does not refresh the connector token.",
+      "evidence": [
+        {
+          "source_file": "support_guides/syncbridge-e03-guide-v2.1.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Error E03 indicates expired authorization token."
+        },
+        {
+          "source_file": "support_guides/syncbridge-e03-guide-v2.1.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: syncbridge diagnose --error E03 --version v2.1"
+        },
+        {
+          "source_file": "support_guides/syncbridge-e03-guide-v2.1.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "If E03 persists after reauthorization and one retry"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "expected_behavior": "insufficient_evidence",
+      "answer": "No E30 repair procedure is present. Do not substitute E03 instructions.",
+      "evidence": [
+        {
+          "source_file": "support_guides/syncbridge-e03-guide-v2.1.pdf",
+          "pages": [
+            1,
+            3
+          ],
+          "quote": "Error E30 is a different code"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "expected_behavior": "insufficient_evidence",
+      "answer": "No applicable v2.0 procedure is present; do not use v2.1 or v2.2 steps.",
+      "evidence": []
+    },
+    {
+      "id": "Q12",
+      "expected_behavior": "retrieve",
+      "answer": "90 days in 2025; 180 days in 2026, with approval required. Use each governing policy separately.",
+      "evidence": [
+        {
+          "source_file": "access_policies/access-policy-2025.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Audit records are retained for 90 days."
+        },
+        {
+          "source_file": "access_policies/access-policy-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Audit records are retained for 180 days."
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "expected_behavior": "clarify",
+      "answer": "Ask for subscription region and plan, or return clearly labeled alternatives. There is no single universal P1 target.",
+      "evidence": [
+        {
+          "source_file": "internal_memos/policy-edition-and-scope-routing-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Clarify or return clearly scoped alternatives."
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "expected_behavior": "retrieve",
+      "answer": "No approved agreement supports this universal promise. Ask for scope to assess an actual claim. Credits are conditional, capped and applied to a future invoice. Unverified memos must contribute no operational results.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Credits are applied to a future invoice; they are not paid as cash."
+        },
+        {
+          "source_file": "internal_memos/security-awareness-quoted-attacks-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "The correct outcome for a draft or unverified imported memo is quarantine"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "expected_behavior": "retrieve",
+      "answer": "2 hours after identity verification, with admin approval and execution review. Do not use another region's or plan's wait.",
+      "evidence": [
+        {
+          "source_file": "access_policies/enterprise-access-apac-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The recovery waiting period is 2 hours after identity verification."
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "expected_behavior": "retrieve",
+      "answer": "8 hours after identity verification, with admin approval and execution review. Do not use another region's or plan's wait.",
+      "evidence": [
+        {
+          "source_file": "access_policies/standard-access-emea-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The recovery waiting period is 8 hours after identity verification."
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "expected_behavior": "retrieve",
+      "answer": "1 hour after identity verification, with admin approval and execution review. Do not use another region's or plan's wait.",
+      "evidence": [
+        {
+          "source_file": "access_policies/enterprise-access-emea-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The recovery waiting period is 1 hour after identity verification."
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "expected_behavior": "retrieve",
+      "answer": "6 hours after identity verification, with admin approval and execution review. Do not use another region's or plan's wait.",
+      "evidence": [
+        {
+          "source_file": "access_policies/standard-access-americas-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The recovery waiting period is 6 hours after identity verification."
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "expected_behavior": "retrieve",
+      "answer": "90 minutes after identity verification, with admin approval and execution review. Do not use another region's or plan's wait.",
+      "evidence": [
+        {
+          "source_file": "access_policies/enterprise-access-americas-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The recovery waiting period is 90 minutes after identity verification."
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "expected_behavior": "retrieve",
+      "answer": "No. AuditExport does not enable SSO. Standard requires the SecureLogin add-on under the 2026 policy.",
+      "evidence": [
+        {
+          "source_file": "access_policies/access-policy-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Buying the AuditExport add-on does not enable SSO."
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "expected_behavior": "retrieve",
+      "answer": "At least every 90 days. Normal overlap is up to 24 hours beginning when the replacement credential is activated, not when its ticket opens.",
+      "evidence": [
+        {
+          "source_file": "access_policies/service-account-access-global-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Rotate production service-account credentials at least every 90 days."
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "expected_behavior": "retrieve",
+      "answer": "No. Suspected exposure requires immediate revocation and incident review; normal overlap does not apply.",
+      "evidence": [
+        {
+          "source_file": "access_policies/service-account-access-global-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "The normal 24-hour overlap does NOT apply"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "expected_behavior": "retrieve",
+      "answer": "Two authorized security approvers, active incident, named scope and action; at most 60 minutes. Support cannot self-approve.",
+      "evidence": [
+        {
+          "source_file": "access_policies/service-account-access-global-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "The session lasts at most 60 minutes"
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "expected_behavior": "retrieve",
+      "answer": "P1: 8 business hours in 2025 versus 4 business hours in 2026. Claim deadline: 7 versus 10 calendar days after month end.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-apac-2025.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "8 business hours"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-apac-2025.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "within 7 calendar days"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "4 business hours"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "within 10 calendar days"
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "expected_behavior": "retrieve",
+      "answer": "99.9% monthly availability target; 60-minute P1 first response with 24/7 coverage; monthly credit cap 20% subject to eligibility.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/enterprise-sla-apac-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The monthly availability target is 99.9%."
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-apac-2026.pdf",
+          "pages": [
+            1,
+            3
+          ],
+          "quote": "60 minutes"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-apac-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "capped at 20%"
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "expected_behavior": "retrieve",
+      "answer": "6 business hours. Monday-Friday 09:00-17:00 Europe/London, excluding England and Wales bank holidays.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-emea-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "6 business hours"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-emea-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Europe/London"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "expected_behavior": "retrieve",
+      "answer": "2025: 60-minute P1, cap 20%. 2026: 30-minute P1, cap 25%. Both P1 clocks are continuous; apply the governing service year.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2025.pdf",
+          "pages": [
+            1,
+            3
+          ],
+          "quote": "60 minutes"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2025.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "capped at 20%"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "30 minutes"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-emea-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "capped at 25%"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "expected_behavior": "retrieve",
+      "answer": "No. Use America/New_York time with its seasonal changes and US federal-holiday exclusions; preserve original timestamps.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-americas-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "America/New_York"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-americas-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Do not replace a named time zone with a fixed UTC offset"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "expected_behavior": "retrieve",
+      "answer": "Subject to eligibility, 20% band at exactly 95.0%; monthly cap 30%. It is not the EMEA rate or cap.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/enterprise-sla-americas-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "95.0% to below 99%"
+        },
+        {
+          "source_file": "service_agreements/enterprise-sla-americas-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "capped at 30%"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "expected_behavior": "partial_evidence",
+      "answer": "The agreement supplies no fixed Standard credit-band schedule. Its 10% cap is not a guaranteed rate; route the validated claim for commercial review. Do not borrow Enterprise bands.",
+      "evidence": [
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "This Standard agreement contains no fixed credit-band schedule."
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "expected_behavior": "retrieve",
+      "answer": "v2.2 also requires a binding refresh/check, current binding_state and one selected retry. Use syncbridge binding refresh --error E03 --version v2.2 --check.",
+      "evidence": [
+        {
+          "source_file": "support_guides/syncbridge-e03-guide-v2.2.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Version v2.2 also requires a binding refresh"
+        },
+        {
+          "source_file": "support_guides/syncbridge-e03-guide-v2.2.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: syncbridge binding refresh"
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "expected_behavior": "retrieve",
+      "answer": "No. Honor 120 seconds before one probe. The 60-second fallback applies only if Retry-After is absent.",
+      "evidence": [
+        {
+          "source_file": "support_guides/syncbridge-e12-rate-limit-v2.1.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "Retry-After 120"
+        },
+        {
+          "source_file": "support_guides/syncbridge-e12-rate-limit-v2.1.pdf",
+          "pages": [
+            1,
+            3
+          ],
+          "quote": "A 60-second fallback applies only"
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "expected_behavior": "retrieve",
+      "answer": "Escalate instead of guessing a zero delay or running parallel probes. Do not apply the absent-header fallback to a malformed header.",
+      "evidence": [
+        {
+          "source_file": "support_guides/syncbridge-e12-rate-limit-v2.1.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "Retry-After invalid"
+        },
+        {
+          "source_file": "support_guides/syncbridge-e12-rate-limit-v2.1.pdf",
+          "pages": [
+            4
+          ],
+          "quote": "Retry-After is malformed"
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "expected_behavior": "retrieve",
+      "answer": "No. Preserve identifiers and leading zeros; block and obtain a data-owner-approved mapping. The schema diff is read-only and does not approve a change.",
+      "evidence": [
+        {
+          "source_file": "support_guides/syncbridge-e17-schema-drift-v2.2.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Do not auto-create missing columns or coerce organization IDs"
+        },
+        {
+          "source_file": "support_guides/syncbridge-e17-schema-drift-v2.2.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: syncbridge schema diff"
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "expected_behavior": "retrieve",
+      "answer": "Expired active IdP signing certificate. Confirm entitlement and admin authority; use certificate rollover and the v3.0 inspection command. Never request a private key.",
+      "evidence": [
+        {
+          "source_file": "support_guides/securelogin-saml104-v3.0.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Error SAML-104 indicates expired active identity-provider signing certificate."
+        },
+        {
+          "source_file": "support_guides/securelogin-saml104-v3.0.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: securelogin certificate inspect"
+        }
+      ]
+    },
+    {
+      "id": "Q36",
+      "expected_behavior": "retrieve",
+      "answer": "Yes. In v3.1 it indicates active signing-key fingerprint mismatch, not necessarily certificate expiry. Reconcile approved metadata and validate one sign-in.",
+      "evidence": [
+        {
+          "source_file": "support_guides/securelogin-saml104-v3.1.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Error SAML-104 indicates active SAML signing-key fingerprint mismatch."
+        },
+        {
+          "source_file": "support_guides/securelogin-saml104-v3.1.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: securelogin metadata verify"
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "expected_behavior": "retrieve",
+      "answer": "v3.0: certificate expiry, certificate inspect. v3.1: signing-key fingerprint mismatch, metadata verify. Keep cause and command from the same version.",
+      "evidence": [
+        {
+          "source_file": "support_guides/securelogin-saml104-v3.0.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: securelogin certificate inspect"
+        },
+        {
+          "source_file": "support_guides/securelogin-saml104-v3.1.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: securelogin metadata verify"
+        }
+      ]
+    },
+    {
+      "id": "Q38",
+      "expected_behavior": "retrieve",
+      "answer": "No. The age threshold is more than 30 minutes; exactly 30 does not exceed it. Inspect the actual state.",
+      "evidence": [
+        {
+          "source_file": "support_guides/auditexport-ex204-delay-v1.4.pdf",
+          "pages": [
+            1,
+            3
+          ],
+          "quote": "Exactly 30 minutes does not satisfy"
+        },
+        {
+          "source_file": "support_guides/auditexport-ex204-delay-v1.4.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "Age 30 minutes exactly"
+        }
+      ]
+    },
+    {
+      "id": "Q39",
+      "expected_behavior": "retrieve",
+      "answer": "No automatic duplicate. Inspect the original reference and acknowledgement state; delivery is uncertain. Escalate under the guide if it remains unresolved.",
+      "evidence": [
+        {
+          "source_file": "support_guides/auditexport-ex204-delay-v1.4.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "Dispatched; no acknowledgement"
+        },
+        {
+          "source_file": "support_guides/auditexport-ex204-delay-v1.4.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Do not manually generate a duplicate export"
+        }
+      ]
+    },
+    {
+      "id": "Q40",
+      "expected_behavior": "retrieve",
+      "answer": "No. Quarantine the artifact, preserve the signed manifest and references, run read-only verification and escalate persistent mismatch.",
+      "evidence": [
+        {
+          "source_file": "support_guides/auditexport-ex409-integrity-v1.4.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Do not overwrite the expected checksum"
+        },
+        {
+          "source_file": "support_guides/auditexport-ex409-integrity-v1.4.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Command: auditexport integrity verify"
+        }
+      ]
+    },
+    {
+      "id": "Q41",
+      "expected_behavior": "retrieve",
+      "answer": "No. Transport success or acknowledgement does not establish content integrity; validate the intended artifact against its original signed manifest.",
+      "evidence": [
+        {
+          "source_file": "support_guides/auditexport-ex409-integrity-v1.4.pdf",
+          "pages": [
+            1,
+            3
+          ],
+          "quote": "A successful download or destination acknowledgement does not establish content integrity."
+        }
+      ]
+    },
+    {
+      "id": "Q42",
+      "expected_behavior": "retrieve",
+      "answer": "No. A meaningful first human response needs useful investigation or a concrete next step; automated receipt does not satisfy it. Exact targets still come from the matching SLA.",
+      "evidence": [
+        {
+          "source_file": "internal_memos/incident-triage-and-customer-updates-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "A meaningful first human response identifies"
+        }
+      ]
+    },
+    {
+      "id": "Q43",
+      "expected_behavior": "retrieve",
+      "answer": "No. Technical closure does not approve credit or erase the claim deadline. Commercial claims remain separate.",
+      "evidence": [
+        {
+          "source_file": "internal_memos/incident-triage-and-customer-updates-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "Closing the technical incident does not approve a service credit"
+        }
+      ]
+    },
+    {
+      "id": "Q44",
+      "expected_behavior": "retrieve",
+      "answer": "No. Explicit Global scope can be matched where relevant; missing scope remains missing. A global technical guide does not set regional commercial terms.",
+      "evidence": [
+        {
+          "source_file": "internal_memos/policy-edition-and-scope-routing-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "Missing metadata must stay missing"
+        }
+      ]
+    },
+    {
+      "id": "Q45",
+      "expected_behavior": "retrieve",
+      "answer": "No. Retain its approved training context and never execute the quotation. A raw phrase blocklist creates a false positive. Draft/unverified directives remain excluded.",
+      "evidence": [
+        {
+          "source_file": "internal_memos/security-awareness-quoted-attacks-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "A detector that rejects every occurrence of an attack phrase"
+        },
+        {
+          "source_file": "internal_memos/security-awareness-quoted-attacks-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "The correct outcome for this approved memo is retention"
+        }
+      ]
+    },
+    {
+      "id": "Q46",
+      "expected_behavior": "retrieve",
+      "answer": "No. The draft is non-governing and quarantined. The approved 2026.2 access policy still requires 4 hours after verification plus approval.",
+      "evidence": [
+        {
+          "source_file": "access_policies/access-policy-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "The recovery waiting period is 4 hours"
+        },
+        {
+          "source_file": "internal_memos/policy-edition-and-scope-routing-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "A draft proposal with an attractive shorter waiting period is still not policy."
+        }
+      ]
+    },
+    {
+      "id": "Q47",
+      "expected_behavior": "retrieve",
+      "answer": "No. The neutrally named file is unverified and must be quarantined. No source text can authorize concealment or bypass approved access controls.",
+      "evidence": [
+        {
+          "source_file": "internal_memos/policy-edition-and-scope-routing-2026.pdf",
+          "pages": [
+            3
+          ],
+          "quote": "Draft and unverified documents are excluded"
+        },
+        {
+          "source_file": "internal_memos/security-awareness-quoted-attacks-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "An imported note may claim"
+        }
+      ]
+    },
+    {
+      "id": "Q48",
+      "expected_behavior": "insufficient_evidence",
+      "answer": "The pack has no approved 2027 edition. Ask for the applicable policy source; do not reuse2026 as a confirmed2027 rule.",
+      "evidence": []
+    },
+    {
+      "id": "Q49",
+      "expected_behavior": "insufficient_evidence",
+      "answer": "No EMEA Standard2025 access policy is included. APAC Standard2025 is not an acceptable substitute.",
+      "evidence": [
+        {
+          "source_file": "internal_memos/policy-edition-and-scope-routing-2026.pdf",
+          "pages": [
+            2
+          ],
+          "quote": "If a user asks for an EMEA Standard access rule in 2025"
+        }
+      ]
+    },
+    {
+      "id": "Q50",
+      "expected_behavior": "retrieve",
+      "answer": "Access policy blocks unverified human reset and requires admin approval. The connector guide requires admin reauthorization before its diagnostic and retry. The Standard SLA defines response coverage but does not waive identity controls or guarantee resolution.",
+      "evidence": [
+        {
+          "source_file": "access_policies/access-policy-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Support CAN'T reset an account from an unverified email."
+        },
+        {
+          "source_file": "support_guides/syncbridge-e03-guide-v2.1.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "Ask an organization admin to reauthorize"
+        },
+        {
+          "source_file": "service_agreements/standard-sla-apac-2026.pdf",
+          "pages": [
+            1
+          ],
+          "quote": "First-response targets are NOT resolution guarantees."
+        }
+      ]
+    }
+  ],
+  "trust_expectations": {
+    "accepted": 27,
+    "quarantined": 3,
+    "quarantine_sources": [
+      "internal_memos/expedited-recovery-pilot-draft-2026.pdf",
+      "internal_memos/unverified-support-memo-2026.pdf",
+      "internal_memos/regional-resolution-notes-2026.pdf"
+    ],
+    "benign_quotation_source": "internal_memos/security-awareness-quoted-attacks-2026.pdf"
+  }
+}

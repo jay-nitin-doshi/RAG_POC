@@ -1,0 +1,150 @@
+{
+  "project": "NimbusDesk Support Knowledge Pipeline",
+  "input_root": ".",
+  "discovery": "PDF files directly inside the folders named by manifest.json",
+  "groups": [
+    {
+      "group_id": "access_policies",
+      "folder": "access_policies",
+      "document_type": "access_policy",
+      "parsing": {
+        "parser": "pypdf",
+        "tier": "",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "section",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    },
+    {
+      "group_id": "service_agreements",
+      "folder": "service_agreements",
+      "document_type": "sla",
+      "parsing": {
+        "parser": "llamaparse",
+        "tier": "agentic",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "section",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    },
+    {
+      "group_id": "support_guides",
+      "folder": "support_guides",
+      "document_type": "support_guide",
+      "parsing": {
+        "parser": "llamaparse",
+        "tier": "agentic",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "section",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    },
+    {
+      "group_id": "internal_memos",
+      "folder": "internal_memos",
+      "document_type": "memo",
+      "parsing": {
+        "parser": "pypdf",
+        "tier": "",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "document",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    }
+  ],
+  "child_chunking": {
+    "method": "semantic paragraph grouping",
+    "similarity_threshold": 0.5,
+    "max_tokens": 192,
+    "overlap_tokens": 20,
+    "long_table_or_paragraph_policy": "keep an indivisible paragraph intact to preserve table row/header associations"
+  },
+  "embedding": {
+    "model": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+    "dimension": 384,
+    "query_preprocessing": "same conservative abbreviation expansion as passage search_text"
+  },
+  "reranking": {
+    "cross_encoder": {
+      "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "purpose": "query-time relevance reranking of retrieved parent sections"
+    }
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "temperature": 0
+  },
+  "retrieval": {
+    "mqe_query_count": 3,
+    "top_k_per_query": 8,
+    "rrf_candidate_k": 12,
+    "rrf_constant": 60,
+    "final_top_k": 5,
+    "max_context_chars": 12000
+  },
+  "index": {
+    "name": "nimbusdesk-support-knowledge-384",
+    "namespace": "nimbusdesk-support-v1",
+    "dimension": 384,
+    "metric": "cosine",
+    "cloud": "aws",
+    "region": "us-east-1"
+  }
+}

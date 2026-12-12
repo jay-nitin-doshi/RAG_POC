@@ -1,0 +1,112 @@
+{
+  "groups": [
+    {
+      "group_id": "access_policies",
+      "group_name": "Account Access Policies",
+      "folder": "access_policies",
+      "document_type": "access_policy",
+      "parsing": {
+        "parser": "pypdf",
+        "tier": "",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "section",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    },
+    {
+      "group_id": "service_agreements",
+      "group_name": "Service Level Agreements",
+      "folder": "service_agreements",
+      "document_type": "sla",
+      "parsing": {
+        "parser": "llamaparse",
+        "tier": "agentic",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "section",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    },
+    {
+      "group_id": "support_guides",
+      "group_name": "Product Support Guides",
+      "folder": "support_guides",
+      "document_type": "support_guide",
+      "parsing": {
+        "parser": "llamaparse",
+        "tier": "agentic",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "section",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    },
+    {
+      "group_id": "internal_memos",
+      "group_name": "Internal Memos",
+      "folder": "internal_memos",
+      "document_type": "memo",
+      "parsing": {
+        "parser": "pypdf",
+        "tier": "",
+        "instructions": [
+          "Preserve policy exclusions, table header/value relationships and page order.",
+          "Preserve error codes, versions, amounts, IDs and code punctuation."
+        ],
+        "deterministic_rules": {
+          "section_heading_regex": "^\\s*(?:#{1,6}\\s+)?(\\d+(?:\\.\\d+)+)\\s+(.+)$",
+          "version_regex": "\\bVersion\\s+([0-9]+(?:\\.[A-Za-z0-9]+)*)\\b",
+          "effective_year_regex": "\\bEffective year\\s+(\\d{4})\\b"
+        }
+      },
+      "chunking": {
+        "parent_unit": "document",
+        "child_method": "semantic",
+        "semantic_similarity_threshold": 0.5,
+        "llamaindex_parent_tokens": 512,
+        "llamaindex_child_tokens": 128,
+        "llamaindex_overlap_tokens": 20
+      }
+    }
+  ]
+}

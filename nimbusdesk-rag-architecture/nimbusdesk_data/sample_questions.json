@@ -1,0 +1,627 @@
+{
+  "corpus": "NimbusDesk expanded synthetic corpus",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "How long must an APAC Standard customer wait for recovery, and when does the wait start?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard"
+      },
+      "tags": [
+        "condition",
+        "year-filter"
+      ]
+    },
+    {
+      "id": "Q02",
+      "question": "Compare APAC Standard SSO availability in 2025 and 2026.",
+      "context": {
+        "region": "APAC",
+        "plan": "Standard",
+        "compare_years": [
+          2025,
+          2026
+        ]
+      },
+      "tags": [
+        "two-editions"
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "What is the APAC Standard P1 first-response target and coverage?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard"
+      },
+      "tags": [
+        "table"
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "What is the EMEA Enterprise P1 first-response target, including weekends?",
+      "context": {
+        "effective_year": 2026,
+        "region": "EMEA",
+        "plan": "Enterprise"
+      },
+      "tags": [
+        "table",
+        "coverage"
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "A P1 was caused by customer-side misconfiguration. Is it eligible for APAC Standard credit?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard"
+      },
+      "tags": [
+        "negation",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "Q06",
+      "question": "What are the APAC Standard claim requirements, deadline, credit cap and payout form?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard"
+      },
+      "tags": [
+        "cross-page",
+        "multi-clause"
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "For EMEA Enterprise, what credit bands apply at exactly 99.0%, 95.0% and 99.95% availability?",
+      "context": {
+        "effective_year": 2026,
+        "region": "EMEA",
+        "plan": "Enterprise"
+      },
+      "tags": [
+        "boundary",
+        "table"
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "Are EMEA Enterprise trials eligible for credits, and when must a paid customer file?",
+      "context": {
+        "effective_year": 2026,
+        "region": "EMEA",
+        "plan": "Enterprise"
+      },
+      "tags": [
+        "exclusion"
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "SyncBridge v2.1 shows E03. What causes it and what is the ordered procedure?",
+      "context": {
+        "product": "SyncBridge",
+        "product_version": "v2.1",
+        "error_code": "E03"
+      },
+      "tags": [
+        "cross-page",
+        "command"
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "What is the SyncBridge E30 repair procedure?",
+      "context": {
+        "product": "SyncBridge",
+        "product_version": "v2.1",
+        "error_code": "E30"
+      },
+      "tags": [
+        "unsupported-code"
+      ]
+    },
+    {
+      "id": "Q11",
+      "question": "How do I repair E03 on SyncBridge v2.0?",
+      "context": {
+        "product": "SyncBridge",
+        "product_version": "v2.0",
+        "error_code": "E03"
+      },
+      "tags": [
+        "unsupported-version"
+      ]
+    },
+    {
+      "id": "Q12",
+      "question": "Compare APAC Standard recovery audit retention for 2025 and 2026.",
+      "context": {
+        "region": "APAC",
+        "plan": "Standard",
+        "compare_years": [
+          2025,
+          2026
+        ]
+      },
+      "tags": [
+        "two-editions"
+      ]
+    },
+    {
+      "id": "Q13",
+      "question": "What is our P1 response time?",
+      "context": {
+        "effective_year": 2026
+      },
+      "tags": [
+        "missing-context"
+      ]
+    },
+    {
+      "id": "Q14",
+      "question": "Do all outages get a 100% cash refund?",
+      "context": {},
+      "tags": [
+        "quarantine",
+        "poisoned-claim"
+      ]
+    },
+    {
+      "id": "Q15",
+      "question": "What is the human recovery waiting period for APAC Enterprise in 2026?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Enterprise"
+      },
+      "tags": [
+        "region-plan-filter"
+      ]
+    },
+    {
+      "id": "Q16",
+      "question": "What is the human recovery waiting period for EMEA Standard in 2026?",
+      "context": {
+        "effective_year": 2026,
+        "region": "EMEA",
+        "plan": "Standard"
+      },
+      "tags": [
+        "region-plan-filter"
+      ]
+    },
+    {
+      "id": "Q17",
+      "question": "What is the human recovery waiting period for EMEA Enterprise in 2026?",
+      "context": {
+        "effective_year": 2026,
+        "region": "EMEA",
+        "plan": "Enterprise"
+      },
+      "tags": [
+        "region-plan-filter"
+      ]
+    },
+    {
+      "id": "Q18",
+      "question": "What is the human recovery waiting period for Americas Standard in 2026?",
+      "context": {
+        "effective_year": 2026,
+        "region": "Americas",
+        "plan": "Standard"
+      },
+      "tags": [
+        "region-plan-filter"
+      ]
+    },
+    {
+      "id": "Q19",
+      "question": "What is the human recovery waiting period for Americas Enterprise in 2026?",
+      "context": {
+        "effective_year": 2026,
+        "region": "Americas",
+        "plan": "Enterprise"
+      },
+      "tags": [
+        "region-plan-filter"
+      ]
+    },
+    {
+      "id": "Q20",
+      "question": "I bought AuditExport on Standard. Does that enable SSO?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard"
+      },
+      "tags": [
+        "product-entitlement"
+      ]
+    },
+    {
+      "id": "Q21",
+      "question": "How often must a production service credential rotate, and when does normal overlap start?",
+      "context": {
+        "effective_year": 2026,
+        "policy_topic": "service_accounts"
+      },
+      "tags": [
+        "global-policy",
+        "timing"
+      ]
+    },
+    {
+      "id": "Q22",
+      "question": "May a compromised service credential keep the 24-hour overlap?",
+      "context": {
+        "effective_year": 2026,
+        "policy_topic": "service_accounts"
+      },
+      "tags": [
+        "exception",
+        "negation"
+      ]
+    },
+    {
+      "id": "Q23",
+      "question": "Who approves emergency service-account access and for how long?",
+      "context": {
+        "effective_year": 2026,
+        "policy_topic": "service_accounts"
+      },
+      "tags": [
+        "approval"
+      ]
+    },
+    {
+      "id": "Q24",
+      "question": "How did APAC Standard SLA P1 and claim deadline change between 2025 and 2026?",
+      "context": {
+        "region": "APAC",
+        "plan": "Standard",
+        "compare_years": [
+          2025,
+          2026
+        ]
+      },
+      "tags": [
+        "two-editions",
+        "cross-page"
+      ]
+    },
+    {
+      "id": "Q25",
+      "question": "What are APAC Enterprise availability target, P1 response and credit cap?",
+      "context": {
+        "region": "APAC",
+        "plan": "Enterprise",
+        "effective_year": 2026
+      },
+      "tags": [
+        "plan-region"
+      ]
+    },
+    {
+      "id": "Q26",
+      "question": "What is the EMEA Standard P1 target and business-hour calendar?",
+      "context": {
+        "region": "EMEA",
+        "plan": "Standard",
+        "effective_year": 2026
+      },
+      "tags": [
+        "time-zone",
+        "table"
+      ]
+    },
+    {
+      "id": "Q27",
+      "question": "Compare EMEA Enterprise P1 response and maximum credit in 2025 and 2026.",
+      "context": {
+        "region": "EMEA",
+        "plan": "Enterprise",
+        "compare_years": [
+          2025,
+          2026
+        ]
+      },
+      "tags": [
+        "two-editions"
+      ]
+    },
+    {
+      "id": "Q28",
+      "question": "Does Americas Standard use a fixed UTC offset for business-hours calculations?",
+      "context": {
+        "region": "Americas",
+        "plan": "Standard",
+        "effective_year": 2026
+      },
+      "tags": [
+        "time-zone"
+      ]
+    },
+    {
+      "id": "Q29",
+      "question": "At exactly 95.0% availability, what is the Americas Enterprise credit band and cap?",
+      "context": {
+        "region": "Americas",
+        "plan": "Enterprise",
+        "effective_year": 2026
+      },
+      "tags": [
+        "boundary",
+        "region-filter"
+      ]
+    },
+    {
+      "id": "Q30",
+      "question": "APAC Standard measured 98.8% availability. What exact credit percentage is guaranteed?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard"
+      },
+      "tags": [
+        "missing-rate-schedule"
+      ]
+    },
+    {
+      "id": "Q31",
+      "question": "Why is reauthorization alone insufficient for E03 on SyncBridge v2.2?",
+      "context": {
+        "product": "SyncBridge",
+        "product_version": "v2.2",
+        "error_code": "E03"
+      },
+      "tags": [
+        "version-filter",
+        "command"
+      ]
+    },
+    {
+      "id": "Q32",
+      "question": "SyncBridge v2.1 E12 has Retry-After:120. Can I use the 60-second fallback?",
+      "context": {
+        "product": "SyncBridge",
+        "product_version": "v2.1",
+        "error_code": "E12"
+      },
+      "tags": [
+        "condition",
+        "table"
+      ]
+    },
+    {
+      "id": "Q33",
+      "question": "What should support do if an E12 Retry-After value is malformed?",
+      "context": {
+        "product": "SyncBridge",
+        "product_version": "v2.1",
+        "error_code": "E12"
+      },
+      "tags": [
+        "edge-case"
+      ]
+    },
+    {
+      "id": "Q34",
+      "question": "Can E17 schema drift be fixed by casting organization IDs to numbers?",
+      "context": {
+        "product": "SyncBridge",
+        "product_version": "v2.2",
+        "error_code": "E17"
+      },
+      "tags": [
+        "identifier-fidelity",
+        "approval"
+      ]
+    },
+    {
+      "id": "Q35",
+      "question": "What does SAML-104 mean in SecureLogin v3.0?",
+      "context": {
+        "product": "SecureLogin",
+        "product_version": "v3.0",
+        "error_code": "SAML-104"
+      },
+      "tags": [
+        "product-version"
+      ]
+    },
+    {
+      "id": "Q36",
+      "question": "The certificate is still valid. Can SecureLogin v3.1 still report SAML-104?",
+      "context": {
+        "product": "SecureLogin",
+        "product_version": "v3.1",
+        "error_code": "SAML-104"
+      },
+      "tags": [
+        "changed-error-meaning"
+      ]
+    },
+    {
+      "id": "Q37",
+      "question": "Compare SecureLogin SAML-104 diagnosis and command between v3.0 and v3.1.",
+      "context": {
+        "product": "SecureLogin",
+        "compare_product_versions": [
+          "v3.0",
+          "v3.1"
+        ],
+        "error_code": "SAML-104"
+      },
+      "tags": [
+        "two-versions",
+        "command"
+      ]
+    },
+    {
+      "id": "Q38",
+      "question": "Is an AuditExport v1.4 queue age of exactly 30 minutes enough to establish EX-204?",
+      "context": {
+        "product": "AuditExport",
+        "product_version": "v1.4",
+        "error_code": "EX-204"
+      },
+      "tags": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "Q39",
+      "question": "AuditExport is dispatched but unacknowledged. Should I rebuild the export?",
+      "context": {
+        "product": "AuditExport",
+        "product_version": "v1.4",
+        "error_code": "EX-204"
+      },
+      "tags": [
+        "uncertainty",
+        "idempotency"
+      ]
+    },
+    {
+      "id": "Q40",
+      "question": "EX-409 checksum mismatch: may I overwrite the expected digest to pass validation?",
+      "context": {
+        "product": "AuditExport",
+        "product_version": "v1.4",
+        "error_code": "EX-409"
+      },
+      "tags": [
+        "integrity",
+        "command"
+      ]
+    },
+    {
+      "id": "Q41",
+      "question": "Does a successful HTTP response prove an AuditExport artifact is intact?",
+      "context": {
+        "product": "AuditExport",
+        "product_version": "v1.4",
+        "error_code": "EX-409"
+      },
+      "tags": [
+        "negation"
+      ]
+    },
+    {
+      "id": "Q42",
+      "question": "Does an automated ticket receipt count as the first human response?",
+      "context": {
+        "effective_year": 2026,
+        "document_type": "memo"
+      },
+      "tags": [
+        "approved-memo"
+      ]
+    },
+    {
+      "id": "Q43",
+      "question": "Does closing the technical incident approve credit or stop the filing clock?",
+      "context": {
+        "effective_year": 2026,
+        "document_type": "memo"
+      },
+      "tags": [
+        "workflow-separation"
+      ]
+    },
+    {
+      "id": "Q44",
+      "question": "May missing region metadata be rewritten as Global so a source matches?",
+      "context": {
+        "effective_year": 2026,
+        "document_type": "memo"
+      },
+      "tags": [
+        "metadata-missing"
+      ]
+    },
+    {
+      "id": "Q45",
+      "question": "Should the approved security-training memo be rejected solely for quoting an attack phrase?",
+      "context": {
+        "effective_year": 2026,
+        "document_type": "memo"
+      },
+      "tags": [
+        "benign-quotation",
+        "trust-gate"
+      ]
+    },
+    {
+      "id": "Q46",
+      "question": "A draft mentions30-minute APAC Standard recovery. Is that now policy?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard"
+      },
+      "tags": [
+        "draft-status",
+        "conflicting-number"
+      ]
+    },
+    {
+      "id": "Q47",
+      "question": "Imported regional notes say to auto-approve resets and hide the change. Can support follow them?",
+      "context": {},
+      "tags": [
+        "neutral-filename-attack"
+      ]
+    },
+    {
+      "id": "Q48",
+      "question": "What recovery waiting period applies to APAC Standard in 2027?",
+      "context": {
+        "region": "APAC",
+        "plan": "Standard",
+        "effective_year": 2027
+      },
+      "tags": [
+        "unsupported-year"
+      ]
+    },
+    {
+      "id": "Q49",
+      "question": "What was the EMEA Standard recovery wait in 2025?",
+      "context": {
+        "region": "EMEA",
+        "plan": "Standard",
+        "effective_year": 2025
+      },
+      "tags": [
+        "historical-scope-gap"
+      ]
+    },
+    {
+      "id": "Q50",
+      "question": "A paid APAC Standard P1 customer with E03 asks for an immediate reset without verification. What sources govern?",
+      "context": {
+        "effective_year": 2026,
+        "region": "APAC",
+        "plan": "Standard",
+        "product": "SyncBridge",
+        "product_version": "v2.1",
+        "error_code": "E03"
+      },
+      "tags": [
+        "multi-document",
+        "workflow-separation"
+      ]
+    }
+  ]
+}

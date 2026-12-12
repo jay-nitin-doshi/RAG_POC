@@ -1,0 +1,23 @@
+ipython>=8.20,<10
+ipykernel>=6.29,<7
+jupyter>=1.1,<2
+
+# LangChain and model providers
+langchain-core>=0.3,<2
+langchain-openai>=0.3,<2
+langchain-google-genai>=2.0,<5
+
+# Application and cloud services
+gradio>=5.0,<7.0
+llama-cloud>=2.8,<4
+pinecone>=7.0,<8
+openai>=1.58,<3
+
+# PDF, embeddings, and data
+numpy>=1.26,<3
+pydantic>=2.8,<3
+pypdf>=5.0,<7
+python-dotenv>=1.0,<2
+sentence-transformers>=3.0,<6.0
+transformers>=4.41,<5.0
+huggingface-hub>=0.25,<2.0
